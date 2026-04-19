@@ -4,15 +4,15 @@ body{
     align-items:center;
 }
 .guide{
-    max-width:1221px;
+    width:1221px;
     height:253px;
-    border:2px blue solid;
+    border:2px ;
     display:flex;
     flex-direction:column;
     justify-content:space-between;
     align-items:center;
     text-align:center;
-    margin:50px auto;
+    margin-bottom:50px ;
 }
 
 .guide-top{
@@ -24,13 +24,13 @@ body{
     line-height:100%;
     letter-spacing:-4%;
     color:#000000;
-    border:2px green solid;
+    border:2px ;
 }
 
 .guide-middle{
     width:324px;
     height:40px;
-    border:2px brown solid;
+    border:2px ;
     display:flex;
     justify-content:center;
     align-items:center;
@@ -53,28 +53,35 @@ body{
     line-height:28px;
     letter-spacing:0%;
     color:#000000 60%;
-    border:2px pink solid;
+    border:2px ;
 }
 
 .fire img{
     align-items:center;
-    /* width:1280px; */
-    /* height:600px; */
+    width:auto; 
+    height:600px; 
     border-radius:30px;
     justify-content:center;
     padding-left:20px;
-    margin:100px;
+    margin-top:100px;
 }
 
 .blog-content{
-    width:920px;
-    height:1772px;
-    border:2px orange solid;
+    width:auto;
+    /* height:1772px; */
+    border:2px ;
     justify-content:center;
     align-items:center;
     text-align:center;
     display:flex;
     flex-direction:row;
+    gap:30px;
+}
+
+.part1{
+    align-items:center;
+    width:920px;
+    height:1772px;
 }
 
 .part1 h3{
@@ -100,24 +107,39 @@ body{
 }
 
 .part2{
+    /* width:auto; */
+    width:131px;
+    height:205px;
     display:flex;
     flex-direction:column;
     justify-content:center;
     align-items:center;
-    border:2px violet solid;
+    border:2px ;
+    padding:20px;
+    margin-bottom:100%;
+}
+
+.part2-content{
+    align-items:center;
+    margin-bottom:50%;
 }
 
 .share-icons{
-    position:absolute;
+    /* position:absolute; */
     display:flex;
     flex-direction:column;
     right:0;
     gap:20px;
-        border: 2px ;
-        width:133.96px;
-        height:22px;
-        color:#000000;
-        align-items:center;
-        text-align:center;
-        justify-content:space-between;
-        }
+    border: 2px ;
+    width:133.96px;
+    height:22px;
+    color:#000000;
+    align-items:center;
+    text-align:center;
+    justify-content:space-between;
+    }
+
+    .share-icons img{
+        max-width:100%;
+        height:auto;
+    }
